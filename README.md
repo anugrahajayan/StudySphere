@@ -20,16 +20,16 @@ StudySphere is a simple productivity dashboard built using HTML, CSS, and JavaSc
 
 ## 📷 Screenshots
 ### Home Screen
-![Home Screen](screenshots/home.png)
+![Home Screen](Screenshots/home.png)
 
 ### Task Manager
-![Tasks](screenshots/tasks.png)
+![Tasks](Screenshots/tasks.png)
 
 ### Pomodoro Timer
-![Pomodoro](screenshots/timer.png)
+![Pomodoro](Screenshots/timer.png)
 
 ### Task Completion
-![Task in progress](screenshots/task%20completion.png)
+![Task in progress](Screenshots/task%20completion.png)
 
 ## 🚀 Future Improvements
 - Adjustable Pomodoro duration
