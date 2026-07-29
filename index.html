@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>StudySphere</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="hero">
+
+            <h1 class="app-title">StudySphere</h1>
+
+            <h2 id="greeting">
+                Good Evening🌙
+            </h2>
+
+            <p id="quote">
+                "Small progress each day adds up to big results."
+            </p>
+<div id="nameSection">
+
+    <input
+        type="text"
+        id="nameInput"
+        placeholder="Enter your name">
+
+    <button id="saveNameBtn">
+        Continue
+    </button>
+
+</div>
+        </header>
+
+        <section class="stats">
+
+            <div class="card">
+
+                <h3>Completed</h3>
+
+                <span id="completedCount">0</span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Pending</h3>
+
+                <span id="pendingCount">0</span>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Total</h3>
+
+                <span id="totalCount">0</span>
+
+            </div>
+
+        </section>
+
+        <section class="tasks">
+
+            <h2>Today's Tasks</h2>
+
+            <div class="task-input">
+
+                <input
+    type="text"
+    id="taskInput"
+    placeholder="What are you studying today?">
+
+                <button id="addTaskBtn">Add Task</button>
+
+            </div>
+
+            <ul id="taskList">
+
+            </ul>
+
+        </section>
+
+        <section class="progress">
+
+            <h2>Today's Progress</h2>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill" id="progressFill"></div>
+
+            </div>
+
+        </section>
+
+        <section class="pomodoro">
+
+            <h2>Pomodoro Timer</h2>
+
+            <h1 id="timer">
+                25:00
+            </h1>
+
+            <div class="buttons">
+
+                <button id="startBtn">Start</button>
+
+                <button id="pauseBtn">Pause</button>
+
+                <button id="resetBtn">Reset</button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
