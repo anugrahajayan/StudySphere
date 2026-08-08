@@ -179,3 +179,8 @@ function resetTimer() {
 }
 
 resetBtn.addEventListener("click", resetTimer);
+
+const savedName = localStorage.getItem("userName");
+if (savedName) {
+    updateGreeting(savedName);
+}
